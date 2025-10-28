@@ -1,0 +1,10 @@
+,non_missing,n_unique
+gender,4240,2
+blood_pressure_medication,4196,2
+smoking_status,3901,2
+hypertension_history,4240,2
+stroke_history,4240,2
+diabetes_history,4240,2
+high_blood_sugar,4240,2
+education_level,4158,4
+chd_risk,4240,2
